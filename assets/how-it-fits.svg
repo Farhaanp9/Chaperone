@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="Two companies, each with an AI agent and a person, with Chaperone between them" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="1200" height="640" rx="24" fill="#0b0c0e"/>
+
+  <g fill="#15171b" stroke="#2a2e35" stroke-width="2">
+    <rect x="40" y="60" width="300" height="520" rx="20"/>
+    <rect x="860" y="60" width="300" height="520" rx="20"/>
+  </g>
+  <rect x="430" y="40" width="340" height="560" rx="24" fill="#101a30" stroke="#2e6afd" stroke-width="2.5"/>
+
+  <g fill="#f0f1f3" font-size="26" font-weight="700" text-anchor="middle">
+    <text x="190" y="108">The buyer</text>
+    <text x="1010" y="108">The seller</text>
+  </g>
+
+  <g fill="#1d2026" stroke="#353a43" stroke-width="1.5">
+    <rect x="64" y="140" width="252" height="116" rx="14"/>
+    <rect x="64" y="432" width="252" height="116" rx="14"/>
+    <rect x="884" y="140" width="252" height="116" rx="14"/>
+    <rect x="884" y="432" width="252" height="116" rx="14"/>
+  </g>
+  <rect x="884" y="286" width="252" height="116" rx="14" fill="none" stroke="#e3ad55" stroke-width="2" stroke-dasharray="7 6"/>
+
+  <g fill="#f0f1f3" font-size="22" font-weight="600" text-anchor="middle">
+    <text x="190" y="190">AI agent</text>
+    <text x="190" y="482">A person</text>
+    <text x="1010" y="190">AI agent</text>
+    <text x="1010" y="336">Documents</text>
+    <text x="1010" y="482">A person</text>
+  </g>
+  <g fill="#a7adb8" font-size="18" text-anchor="middle">
+    <text x="190" y="220">asks the questions</text>
+    <text x="190" y="512">sees what was flagged</text>
+    <text x="1010" y="220">answers with sources</text>
+    <text x="1010" y="366" fill="#e3ad55">never leave this side</text>
+    <text x="1010" y="512">decides what goes out</text>
+  </g>
+
+  <g transform="translate(540 66) scale(3)" fill="#2e6afd">
+    <path d="M15.21 2.71L15.21 6.7Q15.21 7.76 14.26 8.23A10.55 9.26 0 0 0 14.26 23.77Q15.21 24.24 15.21 25.3L15.21 29.29Q15.21 31.53 13.02 30.99A20 16 0 0 1 13.02 1.01Q15.21 0.47 15.21 2.71ZM24.79 2.71L24.79 6.7Q24.79 7.76 25.74 8.23A10.55 9.26 0 0 1 25.74 23.77Q24.79 24.24 24.79 25.3L24.79 29.29Q24.79 31.53 26.98 30.99A20 16 0 0 0 26.98 1.01Q24.79 0.47 24.79 2.71Z"/>
+    <rect x="14.64" y="11.07" width="10.71" height="9.85" rx="2.38"/>
+  </g>
+  <text x="600" y="212" fill="#f0f1f3" font-size="30" font-weight="700" text-anchor="middle">Chaperone</text>
+  <g stroke="#263a66" stroke-width="1.5">
+    <path d="M458 240H742M458 326H742M458 412H742M458 498H742"/>
+  </g>
+  <g fill="#f0f1f3" font-size="21" font-weight="600" text-anchor="middle">
+    <text x="600" y="277">Knows who is speaking</text>
+    <text x="600" y="363">Enforces sharing rules</text>
+    <text x="600" y="449">Brings in a person</text>
+    <text x="600" y="535">Keeps a signed record</text>
+  </g>
+  <g fill="#9db4e6" font-size="17" text-anchor="middle">
+    <text x="600" y="303">on every message</text>
+    <text x="600" y="389">each company sets its own</text>
+    <text x="600" y="475">when the agents should not decide</text>
+    <text x="600" y="561">that either side can check</text>
+  </g>
+
+  <g stroke="#6f9bff" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M328 198H418M782 198H872M328 490H418M782 490H872"/>
+  </g>
+  <g fill="#6f9bff">
+    <path d="M316 198l13-8v16zM430 198l-13-8v16zM770 198l13-8v16zM884 198l-13-8v16z"/>
+    <path d="M316 490l13-8v16zM430 490l-13-8v16zM770 490l13-8v16zM884 490l-13-8v16z"/>
+  </g>
+</svg>
